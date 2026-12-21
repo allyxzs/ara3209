@@ -1,0 +1,33 @@
+{
+ "n": 3209,
+ "name": "Blacksmithing Quote Builder",
+ "function": "builds an honest blacksmithing quote from materials, bench time and margin",
+ "palette": "#f97316",
+ "layout": "pilltop",
+ "port": 32090,
+ "defaults": [
+  58.0,
+  2.0,
+  35.0,
+  30.0
+ ],
+ "result": [
+  166.4,
+  70.0,
+  128.0,
+  83.2
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M15 45 H95 L70 62 H55 V80 H75 V92 H40 V80 H52 V62 H30 Z\" fill=\"#f97316\"/></svg>"
+}
